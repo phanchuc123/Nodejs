@@ -4,3 +4,11 @@ npm install express
 nodemon: phát hiện thay đổi trong file của bạn
 b1. npm i nodemon --save-dev
 b2. package-json -> script -> thêm "start": "nodemon index.js"
+
+
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/USERNAME/Express.git
+git push -u origin main
