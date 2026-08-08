@@ -1,0 +1,6 @@
+npm init
+npm install express
+
+nodemon: phát hiện thay đổi trong file của bạn
+b1. npm i nodemon --save-dev
+b2. package-json -> script -> thêm "start": "nodemon index.js"
