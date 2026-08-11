@@ -1,0 +1,14 @@
+<h2>PAGE COURSE</h2>
+{{#each courses}}
+<a href="course/{{this.slug}}">
+    <img src={{this.image}} alt="">
+</a>
+<h4>{{this.name}}</h4>
+<h4>{{this.description}}</h4>
+{{else}}
+    <p>Chua co du lieu</p>
+{{/each}}
+
+{{!-- <img src="{{courses.0.image}}" alt="{{courses.0.name}}">
+<h4>{{courses.0.name}}</h4>
+<h4>{{courses.0.description}}</h4> --}}

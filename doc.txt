@@ -5,6 +5,10 @@ nodemon: phát hiện thay đổi trong file của bạn
 b1. npm i nodemon --save-dev
 b2. package-json -> script -> thêm "start": "nodemon index.js"
 
+morgan
+    npm i morgan --save-dev
+handlebar
+    npm i express-handlebars
 
 git init
 git add .
@@ -12,3 +16,22 @@ git commit -m "Initial commit"
 git branch -M main
 git remote add origin https://github.com/USERNAME/Express.git
 git push -u origin main
+
+Method GET
+    //req.query
+    // VD http://localhost:3000/search?q=abc&ref=def
+
+    //req.param 
+    http://localhost:3000/course/nodejs
+
+Method POST
+    //Form Data
+    // req.body
+
+prettier
+   b1. npm i prettier --save-dev
+   b2. package.json -> script -> "beautiful": "prettier --single-quote --trailing-comma all --tab-width 4 --write \"**/*.{js,json,css,scss,md}\"",
+   b3. npm run beautiful
+
+MySQL
+    npm i mysql2
